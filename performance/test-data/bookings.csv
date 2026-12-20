@@ -1,0 +1,11 @@
+firstname,lastname,totalprice,depositpaid,checkin,checkout,additionalneeds
+Ali,Raza,150,true,2027-01-05,2027-01-08,Breakfast
+Sara,Khan,220,false,2027-01-10,2027-01-12,Late checkout
+Omar,Shaikh,95,true,2027-02-01,2027-02-03,Airport pickup
+Ayesha,Malik,310,true,2027-02-14,2027-02-18,Breakfast
+Bilal,Ahmed,120,false,2027-03-02,2027-03-04,Extra pillow
+Hina,Siddiqui,180,true,2027-03-20,2027-03-23,Dinner
+Usman,Qureshi,75,false,2027-04-01,2027-04-02,None
+Zara,Hussain,260,true,2027-04-15,2027-04-19,Breakfast
+Hamza,Iqbal,140,true,2027-05-05,2027-05-07,Parking
+Noor,Fatima,205,false,2027-05-20,2027-05-24,Late checkout

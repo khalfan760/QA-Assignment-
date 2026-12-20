@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Secrets / local config
+.env
+
+# Playwright output
+playwright-report/
+test-results/
+blob-report/
+playwright/.auth/
+playwright/.cache/
+
+# JMeter output (Part 3)
+performance/results/
+performance/report/
+*.jtl
+jmeter.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json

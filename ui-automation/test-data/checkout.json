@@ -1,0 +1,25 @@
+{
+  "taxRate": 0.08,
+  "validCustomer": {
+    "firstName": "Sara",
+    "lastName": "Khan",
+    "postalCode": "75500"
+  },
+  "missingFieldCases": [
+    {
+      "case": "first name",
+      "customer": { "firstName": "", "lastName": "Khan", "postalCode": "75500" },
+      "error": "Error: First Name is required"
+    },
+    {
+      "case": "last name",
+      "customer": { "firstName": "Sara", "lastName": "", "postalCode": "75500" },
+      "error": "Error: Last Name is required"
+    },
+    {
+      "case": "postal code",
+      "customer": { "firstName": "Sara", "lastName": "Khan", "postalCode": "" },
+      "error": "Error: Postal Code is required"
+    }
+  ]
+}

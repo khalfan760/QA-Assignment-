@@ -1,0 +1,20 @@
+{
+  "login": {
+    "invalidCredentials": "Epic sadface: Username and password do not match any user in this service",
+    "usernameRequired": "Epic sadface: Username is required",
+    "passwordRequired": "Epic sadface: Password is required",
+    "notLoggedIn": "Epic sadface: You can only access '/inventory.html' when you are logged in."
+  },
+  "pageTitles": {
+    "products": "Products",
+    "cart": "Your Cart",
+    "checkoutInfo": "Checkout: Your Information",
+    "checkoutOverview": "Checkout: Overview",
+    "checkoutComplete": "Checkout: Complete!"
+  },
+  "checkout": {
+    "completeHeader": "Thank you for your order!",
+    "paymentInfo": "SauceCard #31337",
+    "shippingInfo": "Free Pony Express Delivery!"
+  }
+}
